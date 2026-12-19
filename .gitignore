@@ -1,0 +1,7 @@
+data/
+*.pkl
+*.pt
+*.pth
+ray_results/
+.ipynb_checkpoints/
+.DS_Store

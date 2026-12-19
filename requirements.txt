@@ -1,0 +1,11 @@
+torch
+torchvision
+torchmetrics
+ray[tune]
+pandas
+numpy
+matplotlib
+pillow
+tqdm
+opencv-python
+moviepy<2
