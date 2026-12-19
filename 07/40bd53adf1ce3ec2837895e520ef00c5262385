@@ -1,0 +1,29 @@
+.gitignore
+  s_3d868666c3ced0::t_98b27d11cd32e6 1-7
+LICENSE
+  s_3d868666c3ced0::t_1af4e9a7828506 1-21
+README.md
+  s_3d868666c3ced0::t_4daaad2432fae8 1-52
+notebooks/01_data_preparation.ipynb
+  s_3d868666c3ced0::t_f23c49596a8617 1-123
+notebooks/02_models_training.ipynb
+  s_3d868666c3ced0::t_59a93e0ffc2952 1-141
+requirements.txt
+  s_3d868666c3ced0::t_7d2b54f06c1bb2 1-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0740bd53adf1ce3ec2837895e520ef00c5262385",
+  "prompts": {},
+  "sessions": {
+    "s_3d868666c3ced0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7286e907-970f-40c5-a137-6f8208d5cf93",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "mirivila <mvilairodriguez@gmail.com>"
+    }
+  }
+}
